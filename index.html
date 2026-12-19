@@ -9,36 +9,39 @@
 <meta property="og:title" content="יציבים יחד | העמותה הישראלית לרעד ראשוני">
 <meta property="og:description" content="מודעות, הנגשת ידע, סיוע ותמיכה, ומחקר. האתר בבנייה.">
 <meta name="theme-color" content="#262A6B">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <style>
-*{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;background:#262A6B;color:#fff;font:18px/1.6 "IBM Plex Sans Hebrew",Arial,sans-serif;display:flex;flex-direction:column;min-height:100%}
-main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 20px}
+.hero{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:100%;padding:48px 20px}
 .logo{width:min(560px,90vw);height:auto;display:block;margin:0 auto 36px}
-h1{font-size:clamp(22px,3.4vw,30px);font-weight:600;margin:0 0 12px}
-p{margin:0 auto 10px;max-width:36em;color:#D4D4E1}
+.hero h1{font-size:clamp(1.5rem,3.4vw,1.9rem);font-weight:600;margin:0 0 12px}
+.hero p{margin:0 auto 10px;max-width:36em;color:var(--light)}
 .goals{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0 30px;padding:0;list-style:none}
-.goals li{border:1px solid #4a4f9a;border-radius:99px;padding:6px 16px;font-size:16px}
-a{color:#fff}
-.mail{display:inline-block;margin-top:8px;padding:12px 22px;min-height:48px;border-radius:12px;background:#E8308A;color:#fff;font-weight:600;text-decoration:none}
-.mail:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
-footer{text-align:center;padding:20px;font-size:14px;color:#b9bcd8;background:#171940}
+.goals li{border:1px solid #8a8fd0;border-radius:99px;padding:6px 16px;font-size:1rem}
+.mail{margin-top:8px}
 </style>
 </head>
 <body>
-<main>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<main id="main" tabindex="-1">
+<div class="hero">
 <img class="logo" src="assets/logo-color-on-indigo.svg" alt="יציבים יחד, העמותה הישראלית לרעד ראשוני" width="3376" height="1434">
 <h1>האתר שלנו בבנייה</h1>
 <p>יציבים יחד היא העמותה הישראלית לרעד ראשוני. אנחנו בונים כאן בית לידע, לקהילה ולתמיכה, ובקרוב הוא יהיה פתוח לכולם.</p>
 <ul class="goals" aria-label="תחומי הפעילות שלנו">
 <li>מודעות</li><li>הנגשת ידע</li><li>סיוע ותמיכה</li><li>מחקר</li>
 </ul>
-<p>רוצים ליצור קשר או לשמוע כשהאתר עולה?</p>
-<a class="mail" href="mailto:etandme1il@gmail.com">etandme1il@gmail.com</a>
+<p>רוצים ליצור קשר או לשמוע כשהאתר עולה? כתבו לנו לכתובת:</p>
+<a class="btn mail" href="mailto:etandme1il@gmail.com">etandme1il@gmail.com</a>
+</div>
 </main>
-<footer>יציבים יחד (ע״ר) · מספר עמותה 580848893</footer>
+<footer>
+<nav aria-label="קישורים משפטיים">
+<ul>
+<li><a href="accessibility.html">הצהרת נגישות</a></li>
+<li><a href="privacy.html">מדיניות פרטיות</a></li>
+</ul>
+</nav>
+<p>© 2026 יציבים יחד (ע״ר), מספר עמותה 580848893. כל הזכויות שמורות.</p>
+</footer>
 </body>
 </html>
